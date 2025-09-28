@@ -1,0 +1,37 @@
+{
+  "name": "object-to-xlsx",
+  "version": "0.2.0",
+  "description": "Lightweight utilities for exporting JavaScript objects to XLSX workbooks.",
+  "type": "module",
+  "main": "./index.js",
+  "module": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "sideEffects": false,
+  "peerDependencies": {
+    "jszip": "^3.10.1"
+  },
+  "keywords": [
+    "xlsx",
+    "excel",
+    "export",
+    "jszip"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rohdahal/object-toxlsx.git"
+  },
+  "author": "Rohan Dahal",
+  "license": "Unlicense",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ]
+}
